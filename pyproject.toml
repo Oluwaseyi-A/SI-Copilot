@@ -1,0 +1,18 @@
+[project]
+name = "si-copilot"
+version = "0.1.0"
+description = "Signal Integrity Copilot prototype with LLM + Streamlit"
+readme = "README.md"
+requires-python = ">=3.9"
+
+dependencies = [
+    "openai>=1.0.0",
+    "python-dotenv",
+    "rich",
+    "pandas",
+    "matplotlib",
+    "numpy",
+    "PyYAML",
+    "streamlit",
+    "pytest"
+]

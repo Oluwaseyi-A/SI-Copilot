@@ -1,0 +1,7 @@
+openai>=1.0.0
+python-dotenv
+rich
+pandas
+matplotlib
+numpy
+PyYAML
